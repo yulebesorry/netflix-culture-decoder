@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Culture Decoder</title>
+  <meta name="description" content="A design leadership case study decoding Netflix's organizational culture through Schein, Goffee & Jones, and Design Maturity frameworks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-n">N</span>
+        <span class="logo-text">Culture Decoder</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#snapshot" class="nav-link">Overview</a>
+        <a href="#schein" class="nav-link">Schein</a>
+        <a href="#grid" class="nav-link">Culture Grid</a>
+        <a href="#maturity" class="nav-link">Design Maturity</a>
+        <a href="#evidence" class="nav-link">Evidence</a>
+        <a href="#diagnosis" class="nav-link">Diagnosis</a>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Hero Splash ── -->
+  <section class="hero" id="hero">
+
+    <!-- Background layers -->
+    <div class="hero-bg">
+      <div class="hb-base"></div>
+      <div class="hb-grid"></div>
+      <div class="hb-glow-red"></div>
+      <div class="hb-glow-blue"></div>
+      <div class="hb-vignette"></div>
+      <div class="hb-grain"></div>
+    </div>
+
+    <!-- Eyebrow bar -->
+    <div class="hero-top">
+      <div class="container">
+        <div class="hero-eyebrow-bar">
+          <span class="eyebrow-pill">Design Leadership</span>
+          <span class="eyebrow-sep">&mdash;</span>
+          <span>Culture Profile &middot; 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Two-column main content -->
+    <div class="container hero-container">
+
+      <div class="hero-left">
+        <div class="hero-n-mark">N</div>
+        <h1 class="hero-title">
+          <span class="ht-word">Netflix</span>
+          <span class="ht-word ht-red">Culture</span>
+          <span class="ht-word">Decoder</span>
+        </h1>
+        <p class="hero-sub">Freedom, responsibility, and the cost of excellence.</p>
+        <p class="hero-body">Netflix is famous for giving employees unusual freedom. But that freedom comes with unusually high expectations. This culture profile explores what Netflix says it values, what its systems reveal, and what a designer should understand before joining.</p>
+        <div class="hero-actions">
+          <a href="#snapshot" class="btn-primary">
+            Explore the Culture
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </a>
+          <a href="#diagnosis" class="btn-ghost">Jump to Diagnosis</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-stat-card">
+          <div class="hsc-header">
+            <div class="hsc-live-dot"></div>
+            <span>Culture at a Glance</span>
+          </div>
+          <div class="hsc-stats">
+            <div class="hsc-stat">
+              <span class="hs-val">3</span>
+              <span class="hs-lbl">Frameworks<br>Analyzed</span>
+            </div>
+            <div class="hsc-stat">
+              <span class="hs-val">4.5</span>
+              <span class="hs-lbl">Design<br>Maturity</span>
+            </div>
+            <div class="hsc-stat">
+              <span class="hs-val">8+</span>
+              <span class="hs-lbl">Evidence<br>Sources</span>
+            </div>
+          </div>
+          <div class="hsc-quote">
+            <p>&ldquo;A culture of controlled freedom: autonomy inside a high-performance system.&rdquo;</p>
+          </div>
+          <div class="hsc-tags">
+            <span class="hsc-tag">High Solidarity</span>
+            <span class="hsc-tag">Selective Sociability</span>
+            <span class="hsc-tag">Autonomy-Driven</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scrolling values ticker -->
+    <div class="hero-ticker">
+      <div class="ticker-inner">
+        <span>Autonomy</span><span class="ts">&middot;</span>
+        <span>Candor</span><span class="ts">&middot;</span>
+        <span>Excellence</span><span class="ts">&middot;</span>
+        <span>Freedom</span><span class="ts">&middot;</span>
+        <span>Judgment</span><span class="ts">&middot;</span>
+        <span>High Performance</span><span class="ts">&middot;</span>
+        <span>Talent Density</span><span class="ts">&middot;</span>
+        <span>Responsibility</span><span class="ts">&middot;</span>
+        <span>Impact</span><span class="ts">&middot;</span>
+        <span>Dream Team</span><span class="ts">&middot;</span>
+        <span>Curiosity</span><span class="ts">&middot;</span>
+        <span>Keeper Test</span><span class="ts">&middot;</span>
+        <!-- Duplicate for seamless loop -->
+        <span>Autonomy</span><span class="ts">&middot;</span>
+        <span>Candor</span><span class="ts">&middot;</span>
+        <span>Excellence</span><span class="ts">&middot;</span>
+        <span>Freedom</span><span class="ts">&middot;</span>
+        <span>Judgment</span><span class="ts">&middot;</span>
+        <span>High Performance</span><span class="ts">&middot;</span>
+        <span>Talent Density</span><span class="ts">&middot;</span>
+        <span>Responsibility</span><span class="ts">&middot;</span>
+        <span>Impact</span><span class="ts">&middot;</span>
+        <span>Dream Team</span><span class="ts">&middot;</span>
+        <span>Curiosity</span><span class="ts">&middot;</span>
+        <span>Keeper Test</span><span class="ts">&middot;</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ── Culture Snapshot ── -->
+  <section class="section" id="snapshot">
+    <div class="container">
+      <div class="section-meta reveal">
+        <span class="meta-num">01</span>
+        <span class="meta-label">Overview</span>
+      </div>
+      <h2 class="section-title reveal">Culture Snapshot</h2>
+      <p class="section-sub reveal">Four core patterns that define how Netflix operates.</p>
+
+      <div class="snapshot-grid">
+
+        <div class="snapshot-card reveal" data-expanded="false">
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3 class="card-title">High Autonomy</h3>
+          <p class="card-body">Netflix gives employees freedom to make decisions, but expects strong judgment and accountability.</p>
+          <div class="card-more">
+            <p>This autonomy model assumes that adults with strong judgment can be trusted to make good calls. Netflix reportedly removes many traditional approval processes, giving teams unusual speed and independence. The cost is that judgment failures are not easily forgiven.</p>
+          </div>
+          <button class="card-toggle" aria-label="Expand"><span class="toggle-icon"></span></button>
+        </div>
+
+        <div class="snapshot-card reveal" data-expanded="false">
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="card-title">Radical Candor</h3>
+          <p class="card-body">Direct feedback is treated as part of the culture, not a personality conflict.</p>
+          <div class="card-more">
+            <p>Netflix encourages employees to say directly what they think, including to people more senior than them. This is framed as respect — the idea being that withholding honest feedback is actually unkind. In practice, this requires both psychological safety and a high tolerance for discomfort.</p>
+          </div>
+          <button class="card-toggle" aria-label="Expand"><span class="toggle-icon"></span></button>
+        </div>
+
+        <div class="snapshot-card reveal" data-expanded="false">
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="card-title">High Performance</h3>
+          <p class="card-body">Netflix uses "dream team" language and appears to reward exceptional impact over comfort or stability.</p>
+          <div class="card-more">
+            <p>Netflix's culture memo explicitly compares the company to a professional sports team, not a family. The goal is the best player at every position. High performers are rewarded generously, while those not meeting the bar — even if working hard — may not stay long.</p>
+          </div>
+          <button class="card-toggle" aria-label="Expand"><span class="toggle-icon"></span></button>
+        </div>
+
+        <div class="snapshot-card reveal" data-expanded="false">
+          <div class="card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3 class="card-title">Low Tolerance for Mediocrity</h3>
+          <p class="card-body">The culture seems to expect people to either perform at a very high level or move on.</p>
+          <div class="card-more">
+            <p>Netflix uses the "keeper test" — managers are asked whether they would fight to keep each employee. If the answer is no, the expectation is that the employee should be let go with generous severance. This creates a culture of constant performance awareness.</p>
+          </div>
+          <button class="card-toggle" aria-label="Expand"><span class="toggle-icon"></span></button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Schein's 3 Levels ── -->
+  <section class="section section-alt" id="schein">
+    <div class="container">
+      <div class="section-meta reveal">
+        <span class="meta-num">02</span>
+        <span class="meta-label">Framework</span>
+      </div>
+      <h2 class="section-title reveal">Schein's 3 Levels of Culture</h2>
+      <p class="section-sub reveal">Moving from what's visible to what's assumed.</p>
+
+      <div class="tabs-wrap reveal">
+        <div class="tab-bar" role="tablist">
+          <button class="tab-btn active" role="tab" data-tab="artifacts" aria-selected="true">
+            <span class="tab-n">01</span>Artifacts
+          </button>
+          <button class="tab-btn" role="tab" data-tab="espoused" aria-selected="false">
+            <span class="tab-n">02</span>Espoused Values
+          </button>
+          <button class="tab-btn" role="tab" data-tab="tacit" aria-selected="false">
+            <span class="tab-n">03</span>Tacit Assumptions
+          </button>
+        </div>
+
+        <div class="tab-panels">
+
+          <!-- Artifacts -->
+          <div class="tab-panel active" id="panel-artifacts">
+            <p class="panel-desc">Visible signs of culture — the things you can observe, read, or hear without being a member of the organization.</p>
+            <div class="artifacts-grid">
+              <div class="artifact"><div class="artifact-dot"></div><span>Public Netflix culture memo</span></div>
+              <div class="artifact"><div class="artifact-dot"></div><span>"Freedom and responsibility" language</span></div>
+              <div class="artifact"><div class="artifact-dot"></div><span>Jobs page language around excellence</span></div>
+              <div class="artifact"><div class="artifact-dot"></div><span>High-performance hiring language</span></div>
+              <div class="artifact"><div class="artifact-dot"></div><span>Direct feedback practices</span></div>
+              <div class="artifact"><div class="artifact-dot"></div><span>Few formal rules compared to traditional companies</span></div>
+              <div class="artifact"><div class="artifact-dot"></div><span>Public emphasis on talent density</span></div>
+            </div>
+          </div>
+
+          <!-- Espoused Values -->
+          <div class="tab-panel" id="panel-espoused">
+            <p class="panel-desc">What Netflix says it values — the explicit principles and beliefs the organization publicly claims to stand for.</p>
+            <div class="values-grid">
+              <div class="value-chip">Excellence</div>
+              <div class="value-chip">Freedom</div>
+              <div class="value-chip">Responsibility</div>
+              <div class="value-chip">Candor</div>
+              <div class="value-chip">Judgment</div>
+              <div class="value-chip">Creativity</div>
+              <div class="value-chip">Inclusion</div>
+              <div class="value-chip">Curiosity</div>
+              <div class="value-chip">Selflessness</div>
+              <div class="value-chip">Impact</div>
+            </div>
+          </div>
+
+          <!-- Tacit Assumptions -->
+          <div class="tab-panel" id="panel-tacit">
+            <p class="panel-desc">What Netflix seems to believe at a deeper level — the unspoken assumptions that shape behavior, often without being explicitly stated.</p>
+            <div class="assumptions-list">
+              <div class="assumption"><div class="assumption-bar"></div><p>Great people do better with fewer rules.</p></div>
+              <div class="assumption"><div class="assumption-bar"></div><p>High performers deserve autonomy.</p></div>
+              <div class="assumption"><div class="assumption-bar"></div><p>Direct feedback is a form of respect.</p></div>
+              <div class="assumption"><div class="assumption-bar"></div><p>Comfort is less important than excellence.</p></div>
+              <div class="assumption"><div class="assumption-bar"></div><p>A company should operate more like a professional sports team than a family.</p></div>
+              <div class="assumption"><div class="assumption-bar"></div><p>People who need heavy structure may struggle.</p></div>
+              <div class="assumption"><div class="assumption-bar"></div><p>Trust is earned through judgment and impact.</p></div>
+            </div>
+            <div class="tacit-insight">
+              <p>Netflix's deepest cultural assumption seems to be that <strong>freedom only works when the organization is filled with unusually strong performers</strong>. Autonomy is not casual. It is earned and constantly tested.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Goffee & Jones Culture Grid ── -->
+  <section class="section" id="grid">
+    <div class="container">
+      <div class="section-meta reveal">
+        <span class="meta-num">03</span>
+        <span class="meta-label">Framework</span>
+      </div>
+      <h2 class="section-title reveal">Goffee &amp; Jones Culture Grid</h2>
+      <p class="section-sub reveal">Where does Netflix fall between sociability and solidarity?</p>
+
+      <div class="grid-layout reveal">
+
+        <!-- Chart -->
+        <div class="chart-wrap">
+          <div class="axis-label axis-top">High Sociability</div>
+          <div class="chart-body">
+            <div class="axis-y-label">
+              <span>Low<br>Sociability</span>
+            </div>
+            <div class="culture-chart" id="cultureChart">
+              <!-- Quadrants: TL, TR, BL, BR -->
+              <div class="quadrant q-tl">
+                <strong>Networked</strong>
+                <span>High sociability,<br>Low solidarity</span>
+              </div>
+              <div class="quadrant q-tr">
+                <strong>Communal</strong>
+                <span>High sociability,<br>High solidarity</span>
+              </div>
+              <div class="quadrant q-bl">
+                <strong>Fragmented</strong>
+                <span>Low sociability,<br>Low solidarity</span>
+              </div>
+              <div class="quadrant q-br">
+                <strong>Mercenary</strong>
+                <span>Low sociability,<br>High solidarity</span>
+              </div>
+              <!-- Axes -->
+              <div class="chart-line chart-line-h"></div>
+              <div class="chart-line chart-line-v"></div>
+              <!-- Netflix Marker -->
+              <div class="nf-marker">
+                <div class="nf-ring"></div>
+                <div class="nf-dot"></div>
+                <div class="nf-label">Netflix</div>
+              </div>
+            </div>
+          </div>
+          <div class="axis-x-labels">
+            <span>Low Solidarity</span>
+            <span>High Solidarity</span>
+          </div>
+        </div>
+
+        <!-- Interpretation -->
+        <div class="grid-sidebar">
+          <div class="grid-badge">
+            <div class="grid-badge-dot"></div>
+            <span>Netflix: High Solidarity / Selective Sociability</span>
+          </div>
+          <p>Netflix appears highly goal-driven and aligned around performance, excellence, and business impact. It is not cold exactly, but its warmth seems conditional. The culture values trust, openness, and collaboration, but mainly in service of strong performance.</p>
+          <div class="chart-legend">
+            <div class="legend-item">
+              <div class="legend-pip pip-red"></div>
+              <span>High Solidarity — strong alignment around goals and performance</span>
+            </div>
+            <div class="legend-item">
+              <div class="legend-pip pip-gray"></div>
+              <span>Selective Sociability — warmth present but performance-conditional</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Design Maturity ── -->
+  <section class="section section-alt" id="maturity">
+    <div class="container">
+      <div class="section-meta reveal">
+        <span class="meta-num">04</span>
+        <span class="meta-label">Assessment</span>
+      </div>
+      <h2 class="section-title reveal">Design Maturity</h2>
+      <p class="section-sub reveal">How mature is Netflix in its use of design as a strategic capability?</p>
+
+      <div class="maturity-wrap reveal">
+
+        <!-- Score -->
+        <div class="maturity-hero">
+          <div class="mat-score">
+            <span class="score-big" id="scoreNum">0.0</span><span class="score-denom">&thinsp;/ 5</span>
+          </div>
+          <div class="mat-descriptor">Design as Strategy<br>and System</div>
+        </div>
+
+        <!-- Track -->
+        <div class="mat-track-wrap">
+          <div class="mat-track">
+            <div class="mat-fill" id="matFill"></div>
+            <div class="mat-pin" id="matPin"></div>
+          </div>
+          <div class="mat-stops">
+            <div class="mat-stop" data-n="1"><div class="stop-pip"></div><span class="sn">1</span><span class="sl">Decoration</span></div>
+            <div class="mat-stop" data-n="2"><div class="stop-pip"></div><span class="sn">2</span><span class="sl">Production</span></div>
+            <div class="mat-stop" data-n="3"><div class="stop-pip"></div><span class="sn">3</span><span class="sl">Process</span></div>
+            <div class="mat-stop" data-n="4"><div class="stop-pip"></div><span class="sn">4</span><span class="sl">Strategy</span></div>
+            <div class="mat-stop" data-n="5"><div class="stop-pip"></div><span class="sn">5</span><span class="sl">Culture/<br>System</span></div>
+          </div>
+        </div>
+
+        <!-- Level cards -->
+        <div class="mat-levels">
+          <div class="mat-level" data-n="1">
+            <div class="ml-num">01</div>
+            <div class="ml-name">Design as Decoration</div>
+            <p>Visual polish applied after decisions are made. Design serves marketing and aesthetics, not strategy.</p>
+          </div>
+          <div class="mat-level" data-n="2">
+            <div class="ml-num">02</div>
+            <div class="ml-name">Design as Production</div>
+            <p>Design executes on specifications. Output-focused, sequential process; designers are implementers.</p>
+          </div>
+          <div class="mat-level" data-n="3">
+            <div class="ml-num">03</div>
+            <div class="ml-name">Design as Process</div>
+            <p>Research, prototyping, and testing are integrated. Design has a defined seat at the table.</p>
+          </div>
+          <div class="mat-level mat-level-active" data-n="4">
+            <div class="ml-num">04</div>
+            <div class="ml-name">Design as Strategy</div>
+            <p>Design informs product direction, business decisions, and competitive positioning.</p>
+          </div>
+          <div class="mat-level mat-level-active" data-n="5">
+            <div class="ml-num">05</div>
+            <div class="ml-name">Design as Culture / System</div>
+            <p>Design thinking is embedded in how the whole organization operates. It's a shared capability, not a department.</p>
+          </div>
+        </div>
+
+        <!-- Explanation -->
+        <div class="mat-note-wrap">
+          <p class="mat-explain">Netflix appears to treat design as more than visual polish. Its product experience, personalization, recommendation systems, global interface, accessibility needs, and experimentation culture suggest that design is deeply connected to product strategy and business outcomes.</p>
+          <div class="mat-note">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span>This score is based on public evidence and product observation, not internal access.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Evidence Explorer ── -->
+  <section class="section" id="evidence">
+    <div class="container">
+      <div class="section-meta reveal">
+        <span class="meta-num">05</span>
+        <span class="meta-label">Research</span>
+      </div>
+      <h2 class="section-title reveal">Evidence Explorer</h2>
+      <p class="section-sub reveal">The sources and signals behind this analysis. Placeholder cards — replace with real citations.</p>
+
+      <div class="filter-bar reveal" role="toolbar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="official">Official Sources</button>
+        <button class="filter-btn" data-filter="reviews">Employee Reviews</button>
+        <button class="filter-btn" data-filter="news">News / Articles</button>
+        <button class="filter-btn" data-filter="jobs">Job Postings</button>
+        <button class="filter-btn" data-filter="product">Product Observations</button>
+      </div>
+
+      <div class="evidence-grid" id="evidenceGrid">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Final Diagnosis ── -->
+  <section class="section section-diagnosis" id="diagnosis">
+    <div class="container">
+      <div class="section-meta reveal">
+        <span class="meta-num dim">06</span>
+        <span class="meta-label dim">Conclusion</span>
+      </div>
+      <h2 class="section-title reveal">Final Culture Diagnosis</h2>
+
+      <p class="diagnosis-body reveal">Netflix's culture is best understood as a <strong>high-performance autonomy system</strong>. It gives employees freedom, but that freedom is not soft or casual. It is tied to judgment, candor, and measurable impact. The organization appears to reward people who can operate independently, communicate directly, and produce excellent work without needing heavy process. For designers, Netflix may offer unusual influence and creative challenge, but it likely requires comfort with ambiguity, feedback, and constant performance pressure.</p>
+
+      <div class="takeaway-grid">
+
+        <div class="takeaway tc-best reveal">
+          <div class="tc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Best For</h3>
+          <p>Self-directed designers who like autonomy, feedback, and high standards.</p>
+        </div>
+
+        <div class="takeaway tc-hard reveal">
+          <div class="tc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <h3>Hard For</h3>
+          <p>People who need stability, emotional softness, or detailed direction.</p>
+        </div>
+
+        <div class="takeaway tc-tension reveal">
+          <div class="tc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <h3>Core Tension</h3>
+          <p>Freedom is real, but it comes with constant accountability.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Evidence Document ── -->
+  <section class="section section-sources" id="sources">
+    <div class="container">
+      <div class="sources-inner reveal">
+        <h3>Want to dig deeper?</h3>
+        <p>Sources will include Netflix official culture pages, careers pages, job postings, employee reviews, news articles, LinkedIn signals, and product observations.</p>
+        <a href="https://jobs.netflix.com/" class="btn-outline" target="_blank" rel="noopener noreferrer">View Evidence Document</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-brand"><span class="logo-n">N</span> Culture Decoder</span>
+        <span class="footer-note">Design Leadership Case Study &mdash; 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
